@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SkyView — Weather App</title>
+  <meta name="description" content="SkyView — Clean weather app with animated themes and live data from OpenWeatherMap." />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <!-- Font Awesome (CDN) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous"></script>
+</head>
+<body class="theme-default">
+    
+     <!-- Weather particle canvas (covers viewport, pointer-events: none) -->
+    <canvas id="weather-canvas" class="weather-canvas" aria-hidden="true"></canvas> 
+
+    
+    <div id="clouds-container" class="clouds-container" aria-hidden="true"></div>
+
+
+
+  <main class="app">
+    <header class="app-header">
+      <h1 class="title">🌤️ SkyView</h1>
+      <p class="subtitle">Live weather — simple & pretty</p>
+    </header>
+
+    <section class="search-card" aria-label="Search Weather">
+      <div class="search-row">
+        <input id="city-input" type="text" placeholder="Search city (e.g., Mumbai)" aria-label="City name" />
+        <button id="search-btn" aria-label="Search"><i class="fas fa-search"></i></button>
+        <button id="loc-btn" aria-label="Use my location" title="Use my location"><i class="fas fa-map-marker-alt"></i></button>
+      </div>
+      <p id="error-msg" class="error" role="alert" aria-live="polite"></p>
+    </section>
+
+    <section id="search-history" class="search-history-card hidden" aria-label="Search History">
+      <p class="history-label">Recent Searches</p>
+      <div id="history-list" class="history-list">
+        </div>
+    </section>
+
+    <section id="weather-card" class="weather-card" aria-live="polite">
+
+      <div id="alert-banner" class="alert-banner hidden" role="alert" aria-live="polite">
+        <p id="alert-message" class="alert-message"></p>
+      </div>
+
+      <div class="top">
+        <div class="location">
+          <h2 id="city-name">—</h2>
+          <p id="date">—</p>
+        </div>
+        <div class="icon-wrap">
+          <img id="weather-icon" src="" alt="" />
+        </div>
+      </div>
+
+      <div class="main-info">
+        <p id="temperature" class="temp">--°C</p>
+        <p id="description" class="desc">—</p>
+        <div class="unit-toggle">
+          <button id="celsius-btn" class="active">°C</button>
+          <button id="fahrenheit-btn">°F</button>
+        </div>
+      </div>
+
+      <div class="extras">
+        <div class="extra">
+          <p class="label">Feels like</p>
+          <p id="feels-like">--°C</p>
+        </div>
+        <div class="extra">
+          <p class="label">Humidity</p>
+          <p id="humidity">--%</p>
+        </div>
+        <div class="extra">
+          <p class="label">Wind</p>
+          <p id="wind-speed">-- m/s</p>
+        </div>
+      </div>
+
+      <p id="weather-tip" class="tip">Search a city to get started</p>
+      <div id="loader" class="loader hidden" aria-hidden="true"></div>
+    </section>
+
+    <section id="forecast-card" class="weather-card" aria-live="polite">
+      <h3 class="forecast-title">5-Day Forecast</h3>
+      <div id="forecast-container" class="forecast-container">
+        </div>
+    </section>
+
+    <footer class="app-footer">
+      <small>Built for CodeSpark 72hr Challenge • Deploy: Netlify</small>
+    </footer>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
