@@ -1,0 +1,23 @@
+{
+  "name": "hackathon-codespark-code",
+  "version": "1.0.0",
+  "description": "",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ashishdwivedi29/CodeSpark-hackathon-weather-web-app.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ashishdwivedi29/CodeSpark-hackathon-weather-web-app/issues"
+  },
+  "homepage": "https://github.com/ashishdwivedi29/CodeSpark-hackathon-weather-web-app#readme",
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  }
+}
